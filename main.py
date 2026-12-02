@@ -16,9 +16,9 @@ waiting_for_order = set()
 
 def main_menu_keyboard():
     markup = types.ReplyKeyboardMarkup(resize_keyboard=True)
-    btn1 = types.KeyboardButton("📋 ဝန်ဆောင်မှုနှင့် ဈေးနှုန်း")
-    btn2 = types.KeyboardButton("🛒 မှာယူရန် / စာပို့ရန်")
-    btn3 = types.KeyboardButton("📞 ဆက်သွယ်ရန်")
+    btn1 = types.KeyboardButton("sell")
+    btn2 = types.KeyboardButton("Buy")
+    btn3 = types.KeyboardButton("📞 owner ဆက်သွယ်ရန်")
     markup.add(btn1, btn2)
     markup.add(btn3)
     return markup
