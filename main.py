@@ -4,7 +4,7 @@ from flask import Flask
 import telebot
 from telebot import types
 
-BOT_TOKEN = "ကိုယ့်_BOT_TOKEN_ကို_ဒီကြားထဲ_ထည့်ပါ"
+BOT_TOKEN = "9061997534:AAFp-65ZRlB2cyBKw4tMyBJ-PAIESrbhi5Y"
 ADMIN_CHAT_ID = 123456789  # ကိုယ့် Telegram Numeric ID ဖြင့် အစားထိုးပါ
 CHANNEL_ID = "@YourChannelUsername"  # သို့မဟုတ် -1001234567890
 
