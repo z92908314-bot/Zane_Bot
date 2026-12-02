@@ -33,7 +33,7 @@ def home():
 def send_welcome(message):
     user_action_mode.pop(message.chat.id, None)
     text = (
-        "မင်္ဂလာပါ! Zane Bot မှ ကြိုဆိုပါတယ်။\n"
+        "မင်္ဂလာပါ Zane Bot မှ ကြိုဆိုပါတယ်🤖။\n"
         "အောက်ပါ Menu ခလုတ်များထဲမှ တစ်ခုကို ရွေးချယ်နှိပ်ပါ—"
     )
     bot.reply_to(message, text, reply_markup=main_menu_keyboard())
@@ -44,7 +44,7 @@ def handle_sell_button(message):
     user_action_mode[message.chat.id] = "Sell"
     bot.send_message(
         message.chat.id,
-        "💼 **Sell**\n\nရောင်းချလိုသော acc All info များ (ဈေးနှုန်း၊ အသေးစိတ်) ကို ရိုက်ပို့ပေးပါဗျ။",
+        "💼 **Sell**\n\nရောင်းချလိုသော (acc All info နဲ့ ဈေးနှုန်းဖြတ်ပေးထားခဲ့ပါဗျ လိုင်းတက်ရင် စာပြန်ပေးပါမယ်ဗျ) ကျေးဇူးပါဗျ💝။",
         parse_mode="Markdown",
         reply_markup=main_menu_keyboard(),
     )
@@ -55,7 +55,9 @@ def handle_buy_button(message):
     user_action_mode[message.chat.id] = "Buy"
     bot.send_message(
         message.chat.id,
-        "🛒 **Buy**\n\nဝယ်ယူလိုသော Acc ပုံနဲ့ ပြေစာလေးပို့ပေးပါဗျ (Kpay/Wave.09758651883) ဝယ်ယူအားပေးလို့ ကျေးဇူးပါဗျ။",
+        "🛒 **Buy**\n\nဝယ်ယူလိုသော Acc ပုံနဲ့ ငွေလွဲပြေစာလေးပို့ပေးပါဗျ 
+        (Kpay/Wave.09758651883) 
+        ဝယ်ယူအားပေးလို့ ကျေးဇူးပါဗျ။",
         parse_mode="Markdown",
         reply_markup=main_menu_keyboard(),
     )
@@ -66,7 +68,8 @@ def handle_contact_owner_button(message):
     user_action_mode.pop(message.chat.id, None)
     contact_text = (
         "📞 **owner ဆက်သွယ်ရန်**\n\n"
-        "• Owner: @Mg_Zane_1 လိုင်းပေါ်မရှိလည်း စာပို့ထားနိုင်ပါတယ်ဗျ အရေးကြီးရင် ဖှန်းဆက်နိုင်ပါတယ်ဗျ"
+        "• Owner: @Mg_Zane_1 
+        လိုင်းပေါ်မရှိလည်း စာပို့ထားနိုင်ပါတယ်ဗျ အရေးကြီးရင် ဖှန်းဆက်နိုင်ပါတယ်ဗျ"
 
         "• ဤ Bot မှတစ်ဆင့်လည်း Sell / Buy ခလုတ်နှိပ်၍ စာပို့နိုင်ပါသည်။"
     )
