@@ -5,8 +5,8 @@ import telebot
 from telebot import types
 
 BOT_TOKEN = "9061997534:AAFp-65ZRlB2cyBKw4tMyBJ-PAIESrbhi5Y"
-ADMIN_CHAT_ID = @My_Zane_1  # ကိုယ့် Telegram Numeric ID ဖြင့် အစားထိုးပါ
-CHANNEL_ID = "https://t.me/efootball9282004"  # သို့မဟုတ် -1001234567890
+ADMIN_CHAT_ID = 123456789  # ကိုယ့် Telegram Numeric ID ဖြင့် အစားထိုးပါ
+CHANNEL_ID = "@YourChannelUsername"  # သို့မဟုတ် -1001234567890
 
 bot = telebot.TeleBot(BOT_TOKEN)
 app = Flask(__name__)
@@ -97,7 +97,7 @@ def handle_buy_button(message):
     user_action_mode[message.chat.id] = "Buy"
     bot.send_message(
         message.chat.id,
-        "ဝယ်ယူလိုသော အကောင့် ပုံနဲ့ ငွေလွှဲ ပြေစာလေးပို့ပေးထားပါဗျ လိုင်းတက်တာနဲ့ စာပြန်ပေးပါမယ် ကျေးဇူးပါဗျ",
+        "ဝယ်ယူလိုသော အကောင့် ပုံနဲ့ ငွေလွဲ ပြေစာလေးပို့ပေးထားပါဗျ လိုင်းတက်တာနဲ့ စာပြန်ပေးပါမယ် ကျေးဇူးပါဗျ",
         reply_markup=main_menu_keyboard(),
     )
 
@@ -117,7 +117,7 @@ def handle_contact_owner_button(message):
     user_action_mode.pop(message.chat.id, None)
     bot.send_message(
         message.chat.id,
-        "@Mg_Zane_1 စာပို့ထားလို့ရပါတယ်နော်အရေးကြီးရင် ဖှန်းဆက်နိုင်ပါတယ်ဗျ",
+        "@Mg_Zane_1 စာပို့ထားလို့ပါတယ်နော်အရေးကြီးရင် ဖှန်းဆက်နိုင်ပါတယ်ဗျ",
         reply_markup=main_menu_keyboard(),
     )
 
