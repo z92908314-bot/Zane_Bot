@@ -55,12 +55,11 @@ def handle_buy_button(message):
     user_action_mode[message.chat.id] = "Buy"
     bot.send_message(
         message.chat.id,
-        "🛒 **Buy**\n\nဝယ်ယူလိုသော Acc ပုံနဲ့ ငွေလွဲပြေစာလေးပို့ပေးပါဗျ 
-        (Kpay/Wave.09758651883) 
-        ဝယ်ယူအားပေးလို့ ကျေးဇူးပါဗျ။",
+        "🛒 **Buy**\n\nဝယ်ယူလိုသော Acc ပုံနဲ့ ငွေလွဲပြေစာလေးပို့ပေးထားပါဗျ(Kpay/Wave.09758651883) 
+        ဝယ်ယူအားပေးလို့ ကျေးဇူးပါဗျ။"
+        
         parse_mode="Markdown",
-        reply_markup=main_menu_keyboard(),
-    )
+        reply_markup=main_menu_keyboard(),)
 
 
 @bot.message_handler(func=lambda m: m.text == "📞 owner ဆက်သွယ်ရန်")
